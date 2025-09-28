@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Plot.Domain\Plot.Domain.csproj" />
+    <ProjectReference Include="..\Plot.Plugins.Abstractions\Plot.Plugins.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>

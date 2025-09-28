@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ExceptionLogger.Formatters
+{
+    internal class JsonLogFormatter
+    {
+    }
+    internal class DefaultLogFormatter
+    {
+    }
+}

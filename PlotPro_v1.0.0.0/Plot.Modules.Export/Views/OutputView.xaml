@@ -1,0 +1,11 @@
+﻿<UserControl x:Class="Plot.Modules.Export.Views.OutputView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+              xmlns:prism="http://prismlibrary.com/"
+             prism:ViewModelLocator.AutoWireViewModel="True"
+             MinHeight="56" Padding="8">
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="8">
+        <Button Content="Export SVG" Command="{Binding ExportSvgCommand}" Padding="12,6"/>
+        <!--<Button Content="Auto-Fit" Command="{Binding AutoFitCommand}" Padding="12,6"/>-->
+    </StackPanel>
+</UserControl>

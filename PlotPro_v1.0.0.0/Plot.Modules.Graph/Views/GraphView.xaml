@@ -1,0 +1,14 @@
+﻿<UserControl x:Class="Plot.Modules.Graph.Views.GraphView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+              xmlns:prism="http://prismlibrary.com/"
+             xmlns:c="clr-namespace:Plot.Modules.Graph.Controls"
+             prism:ViewModelLocator.AutoWireViewModel="True">
+    <c:PlotSurface
+      Series="{Binding Series}"
+      XLabel="{Binding XLabel}"
+      YLabel="{Binding YLabel}"
+      
+      AutoFitOnSeriesChange="True"
+      SymmetricAxes="True"/>
+</UserControl>
