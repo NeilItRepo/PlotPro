@@ -1,0 +1,8 @@
+{
+  "FunctionType": "Sinc",
+  "Amplitude": 1.0,
+  "Frequency": 1.0,
+  "Phase": 0.0,
+  "RangeStart": -10.0,
+  "RangeEnd": 10.0
+}

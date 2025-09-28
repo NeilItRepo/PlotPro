@@ -1,0 +1,8 @@
+{
+  "FunctionType": "Cos",
+  "Amplitude": 2.0,
+  "Frequency": 3.0,
+  "Phase": 0.0,
+  "RangeStart": -20.0,
+  "RangeEnd": 20.0
+}
