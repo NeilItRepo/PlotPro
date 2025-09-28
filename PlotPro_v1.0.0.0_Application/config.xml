@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PlotConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Amplitude>2</Amplitude>
+  <Phase>2</Phase>
+  <Frequency>200</Frequency>
+  <XMin>-10</XMin>
+  <XMax>10</XMax>
+  <PluginId>cos</PluginId>
+</PlotConfig>
